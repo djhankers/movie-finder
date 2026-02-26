@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MovieFinder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">🎬 MovieFinder</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#" id="sortNav">Sort 🔽</a></li>
+      <li><a href="#searchSection">Search</a></li>
+    </ul>
+  </nav>
+
+
+
+  <div class="search-container" id="searchSection">
+    <h1>Movie Search</h1>
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search (try 'Batman' or 'Star Wars')..."
+    >
+    <button onclick="searchMovies()">Search</button>
+  </div>
+
+  <div id="moviesContainer" class="movies"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
